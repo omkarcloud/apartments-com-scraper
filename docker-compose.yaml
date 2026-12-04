@@ -1,0 +1,10 @@
+services:
+  apartments-com-scraper:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      # Optional, and not needed: Apartments.com answers your own connection.
+      # - APARTMENTS_COM_PROXY=http://user:pass@host:port
